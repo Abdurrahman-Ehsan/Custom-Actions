@@ -20,6 +20,8 @@ jobs:
         uses: actions/checkout@v5
       - name: Composite Cache dependencies action
         uses: ./.github/Actions/cachedep
+        with:
+          caching: 'false'
       - name: Test code
         id: run-tests
         run: npm run test
